@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h1>Admin Login</h1>
+    <input type="password" id="password" placeholder="Password admin">
+    <button id="loginBtn">Login</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard" class="container" style="display:none;">
+
+    <header class="topbar">
+      <div>
+        <h1>Dashboard</h1>
+        <small id="counter">0 curhat</small>
+      </div>
+      <div class="actions">
+        <button id="refreshBtn" class="secondary">Refresh</button>
+        <button id="logoutBtn" class="secondary">Logout</button>
+      </div>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Cari isi curhat...">
+    </div>
+
+    <div id="curhatList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
